@@ -44,3 +44,9 @@ Sum = 4b * arr_length + 4b
 * lon  (float 8b)        - долгота  
 
 Sum = 4b * arr_length + 20b
+# Запросы
+## Поиск здания по адресу
+* Neo4j
+    MATCH (b:Building)
+    WHERE b.street=STREET_NAME and b.housenumber=HOUSENUMBER
+    RETURN b
