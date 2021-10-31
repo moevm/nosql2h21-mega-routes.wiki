@@ -15,3 +15,32 @@ Sum = 90b
 * lon (float 8b) - долгота  
 
 Sum = 20b
+# SQL model
+![](https://sun9-78.userapi.com/impg/rXfTCXI_JU86TBlIXtMmvHQEID_xjQtUAv5RKg/BwFuE3qtHQQ.jpg?size=390x129&quality=96&sign=c4b1d1d3d5429211674b6dce5fb28b88&type=album)
+## Entities
+### Building
+* id          (int 4b)         - id узла
+* street      (string 25 * 2b) - название улицы
+* housenumber (string 10 * 2b) - номер дома
+* lat         (float 8b)       - широта
+* lon         (float 8b)       - долгота  
+
+Sum = 90b
+### Relation
+* id   (int 4b)          - id отношения
+* name (string 25 * 2b)  - название улицы
+* ways (arr of int (4b)) - id коллекций Way, которые образуют отношение улицы  
+
+Sum = 4b * arr_length + 54b
+### Way
+* id    (int 4b)          - id дороги
+* nodes (arr of int (4b)) - id коллекций Node, которые входят в данный участок дороги  
+
+Sum = 4b * arr_length + 4b
+### Node
+* id   (int 4b)          - id узла
+* ways (arr of int (4b)) - id коллекций Way, в которые входит данный узел
+* lat  (float 8b)        - широта
+* lon  (float 8b)        - долгота  
+
+Sum = 4b * arr_length + 20b
