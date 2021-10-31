@@ -47,6 +47,23 @@ Sum = 4b * arr_length + 20b
 # Запросы
 ## Поиск здания по адресу
 * Neo4j
-    `MATCH (b:Building)`
-    `WHERE b.street=STREET_NAME and b.housenumber=HOUSENUMBER`
-    `RETURN b`
+> MATCH (b:Building)  
+> WHERE b.street=STREET_NAME and b.housenumber=HOUSENUMBER  
+> RETURN b  
+* SQL
+> SELECT * FROM Buildings  
+> WHERE Buildings.street = STREET_NAME AND Buildings.housenumber = HOUSENUMBER  
+## Поиск ближайшего узла дороги к заданным координатам
+* Neo4j
+> match (n:WayNode)  
+> where lat-0.002 <= n.lat and n.lat <= lat+0.002 and  
+>       lon-0.002 <= n.lon and n.lon <= lon+0.002  
+> WITH n, distance(point({latitude:n.lat, longitude:n.lon}), point({latitude: lat, longitude: lon})) as dist  
+> ORDER BY dist ASC  
+> RETURN n limit 1  
+* SQL
+> SELECT *, sqrt(power(Nodes.lat - lat, 2)+power(Nodes.lon - lon, 2)) AS dist FROM Nodes  
+> WHERE (Nodes.lon > lon-0.002) AND (Nodes.lon < lon+0.002) AND  
+>       (Nodes.lat > lat-0.002) AND (Nodes.lat < lat+0.002)  
+> ORDER BY dist  
+> LIMIT 1  
