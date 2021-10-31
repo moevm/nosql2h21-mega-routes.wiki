@@ -12,5 +12,6 @@ Sum = 90b
 ### WayNode
 * id  (int 4b)   - id узла
 * lat (float 8b) - широта
-* lon (float 8b) - долгота
+* lon (float 8b) - долгота  
+
 Sum = 20b
