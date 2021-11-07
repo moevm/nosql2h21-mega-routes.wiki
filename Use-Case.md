@@ -1,4 +1,4 @@
-![](https://sun9-46.userapi.com/impg/byOO95dunp6xAklIVOvMZAO-yxqfTxa32anqog/r8tB3niY17c.jpg?size=1168x749&quality=96&sign=8d53a80fbb9af647b8343bd6f501ab06&type=album)
+![](https://sun9-7.userapi.com/impg/1jkbziomQkvtG0sCggAHS1-yDTo8UaCGyfILJQ/qPOLM5024dU.jpg?size=894x569&quality=96&sign=2b87822dd04d9fc4c9c1dbe31cd7c909&type=album)
 # Сценарии:
 ## Основной сценарий - "Просмотр карты Санкт-Петербурга"  
 	1) Пользователь открывает сайт  
