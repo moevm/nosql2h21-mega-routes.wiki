@@ -1,5 +1,5 @@
 # Neo4j model
-![](https://sun1-96.userapi.com/impg/rSyHNgCENw7stAC1oR8FhTg_dPNU54oapsjqbg/Av-qsWaLV9w.jpg?size=436x68&quality=96&sign=de5bf7bdde97f67b85eaee3de914bc5e&type=album)
+![](https://sun9-82.userapi.com/impg/6DmA4exTVgxaTxoonGcA8a3-NqLjFFzdxRjMFw/eK2iBz8RC_c.jpg?size=376x129&quality=96&sign=cbeefbaebf92b4257c96cd72926fbc29&type=album)
 ## Node labels
 ### Building
 * id          (int 4b)         - id узла
